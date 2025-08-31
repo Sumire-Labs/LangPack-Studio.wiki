@@ -79,7 +79,7 @@ npm run dev
 
 ## 📄 ライセンス
 
-MIT License - 詳細は [LICENSE](https://github.com/Sumire-Labs/LangPack-Studio/blob/main/LICENSE) を参照してください。
+3-Clause BSD License - 詳細は [LICENSE.md](https://github.com/Sumire-Labs/LangPack-Studio/blob/main/LICENSE.md) を参照してください。
 
 ---
 
